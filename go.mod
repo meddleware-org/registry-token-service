@@ -9,4 +9,4 @@ require (
 	github.com/google/uuid v1.6.0
 )
 
-require github.com/meddleware-org/identity-contract v0.0.5
+require github.com/meddleware-org/identity-contract v0.0.6
