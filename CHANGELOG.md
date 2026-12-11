@@ -7,8 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.1.17] - 2026-12-10
+## [0.1.17] - 2026-12-11
 
+- Go 1.26.12 (toolchain and builder image): fixes GO-2026-7037 and GO-2026-7049 in `net/http`, which govulncheck reported against 1.26.11.
 - `identity-contract` v0.0.7: the verifier now refuses a key that states another algorithm, a published key that carries a private member, an RSA modulus outside 2048 to 8192 bits, and reports a wrong key type as `key`. No other behaviour change.
 
 ## [0.1.16] - 2026-12-06
