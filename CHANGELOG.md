@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.18] - 2026-12-12
+
+- `identity-contract` v0.0.9: a cached signing-key set is trusted for at most an hour; when the identity provider stays unreachable past that, token requests are refused instead of served with the old keys (FU-0271).
+
 ## [0.1.17] - 2026-12-11
 
 - Go 1.26.12 (toolchain and builder image): fixes GO-2026-7037 and GO-2026-7049 in `net/http`, which govulncheck reported against 1.26.11.
